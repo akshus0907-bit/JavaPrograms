@@ -19,8 +19,7 @@ class MyThread2 extends Thread{
 			System.out.println("thread 2="+i);
 		}
 		try{
-			t.join(3000);
-			System.out.println("main thread completed");
+			Thread.sleep(2000);
 		}
 		catch(Exception ex){
 			System.out.println(ex);

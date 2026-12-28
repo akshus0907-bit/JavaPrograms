@@ -21,8 +21,7 @@ public class StopMethod {
         t.start();
 
         try {
-            t.join(3000);
-			System.out.println("main thread completed");
+            Thread.sleep(3000);
         } catch (InterruptedException ex) {
             System.out.println(ex);
         }
